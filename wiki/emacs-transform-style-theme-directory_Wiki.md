@@ -4,7 +4,7 @@ Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory 
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-transform-style-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
