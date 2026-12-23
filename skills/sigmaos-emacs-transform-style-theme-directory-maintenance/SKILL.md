@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-emacs-transform-style-theme-directory
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-emacs-transform-style-theme-directory" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
